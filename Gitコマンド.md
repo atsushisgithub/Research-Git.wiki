@@ -1,20 +1,19 @@
-1. 開発準備
+1. 開発準備  
  ※上から順番にコマンドを実行する  
  git fetch  
  git checkout [おおもとのブランチ名]  
  git checkout -b Issue#[割振番号]  
 
-2.開発が終わったら
+2.開発が終わったら  
  git checkout [おおもとのブランチ名]  
  git log --oneline  
 　← 修正前の先頭が、どこにいるか確認
  git checkout Issue#[割振番号]  
  git log --oneline  ← 修正した箇所が、[おおもとのブランチ名]と一致しているか確認  
- git checkout [おおもとのブランチ名]  -- [おおもとのブランチ名]と一致していたら、画面のPullrequで、SquashMergeを実行
-する。  
+ git checkout [おおもとのブランチ名]  -- [おおもとのブランチ名]と一致していたら、画面のPullrequで、SquashMergeを実行する。  
  git pull origin [おおもとのブランチ名]  
 
-※以下、修正した箇所が一致していなかった場合にrebase実行
+※以下、修正した箇所が一致していなかった場合にrebase実行  
  git checkout Issue#[割振番号]  
  git rebase [おおもとのブランチ名] ← 強制的に大元ブランチの変更を取り込む（反映）開始時をずらす
  ※ rebaseが発生する場合 → ブランチを作成したタイミングより、大元ブランチの変更が増えていた  
