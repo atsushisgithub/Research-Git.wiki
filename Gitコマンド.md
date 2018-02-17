@@ -9,10 +9,8 @@
  > git log --oneline
 　← 修正前の先頭が、どこにいるか確認
  > git checkout Issue#[割振番号]
- > git log --oneline
-　← 修正した箇所が、[おおもとのブランチ名]と一致しているか確認
- > git checkout [おおもとのブランチ名]
--- [おおもとのブランチ名]と一致していたら、画面のPullrequで、SquashMergeを実行
+ > git log --oneline  ← 修正した箇所が、[おおもとのブランチ名]と一致しているか確認
+ > git checkout [おおもとのブランチ名]  -- [おおもとのブランチ名]と一致していたら、画面のPullrequで、SquashMergeを実行
 する。
  > git pull origin [おおもとのブランチ名]
 
