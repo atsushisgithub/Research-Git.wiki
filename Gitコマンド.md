@@ -1,8 +1,8 @@
 1. 開発準備
  ※上から順番にコマンドを実行する
- > git fetch
- > git checkout [おおもとのブランチ名]
- > git checkout -b Issue#[割振番号]
+ git fetch
+ git checkout [おおもとのブランチ名]
+ git checkout -b Issue#[割振番号]
 
 2.開発が終わったら
  > git checkout [おおもとのブランチ名]
